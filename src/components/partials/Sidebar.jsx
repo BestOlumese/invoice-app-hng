@@ -5,7 +5,7 @@ function Sidebar() {
   return (
     <aside 
       aria-label="Sidebar Navigation"
-      className="hidden lg:flex h-screen w-[103px] bg-[#373B53] dark:bg-primary-300 rounded-r-[20px] flex-col items-center justify-between"
+      className="hidden lg:flex fixed top-0 left-0 bottom-0 h-screen w-[103px] bg-[#373B53] dark:bg-primary-300 rounded-r-[20px] flex-col items-center justify-between z-[60]"
     >
       <img src="/logo.png" alt="Invoice App Logo" className="w-full h-auto" />
       <div className="w-full">

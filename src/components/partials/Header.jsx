@@ -3,7 +3,7 @@ import ToggleButton from "../ui/toggle-button";
 
 function Header() {
   return (
-    <header className="flex lg:hidden h-[80px] w-screen bg-[#373B53] dark:bg-primary-300 items-center justify-between">
+    <header className="flex lg:hidden fixed top-0 left-0 right-0 h-[80px] w-full bg-[#373B53] dark:bg-primary-300 items-center justify-between z-[60]">
       <img src="/logo.png" alt="Invoice App Logo" className="h-full w-auto" />
       <div className="h-full flex items-center justify-end">
         <div className="flex items-center justify-center px-6">
