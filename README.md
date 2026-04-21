@@ -8,15 +8,19 @@ A professional, fully responsive Invoice Management System built with React, Tai
 ## 🛠️ Tech Stack
 - **Framework**: React 19
 - **Routing**: React Router 7
-- **Styling**: Tailwind CSS 4 (Vanilla CSS variables used for theme tokens)
+- **Styling**: Tailwind CSS 4 (using CSS variables for theme tokens)
+- **State Management**: **Zustand** (with `persist` middleware)
 - **Icons**: React Icons (Fi icons)
-- **State Management**: React Hooks (useState, useMemo, useEffect, useContext)
 
 ## ✨ Key Features
 - **Full CRUD Operations**: Create new invoices, view details, update existing ones, and delete with confirmation.
-- **Form Management**: Real-time validation, dynamic item lists, and total calculations.
-- **Status Logic**: Filter invoices by status (Paid, Pending, Draft) and mark invoices as paid.
-- **Theme Support**: Seamless Dark/Light mode toggle with local storage persistence.
+- **Persistent Storage**: All invoices and theme settings are saved to **Local Storage**, ensuring data remains available across browser sessions.
+- **Automatic Business Logic**:
+  - Unique ID generation (e.g., `#AA0000`).
+  - Automatic due date calculation based on payment terms (1, 7, 14, or 30 days).
+  - Real-time total calculation for item lists.
+- **Form Management**: Robust validation with visual error feedback and optimistic UI updates.
+- **Theme Support**: Seamless Dark/Light mode toggle.
 - **Advanced UI**: Premium glassmorphism effects, smooth transitions, and design-accurate spacing.
 
 ## ♿ Accessibility Notes
@@ -30,9 +34,10 @@ A high priority was placed on making this application accessible:
 - **Color Contrast**: Adjusted status badge text colors (WCAG AA compliant) to ensure readability against light backgrounds.
 
 ## 🏗️ Architecture & Trade-offs
+- **State Management**: Chose Zustand over Redux for its lightweight footprint and seamless persistence middleware, which fits the modern React 19 stack perfectly.
 - **Component Structure**: Highly modular design with reusable UI components (Buttons, FormFields, StatusFilters).
-- **Local Persistence**: Used `localStorage` for theme persistence to ensure a consistent experience across reloads without a backend dependency.
 - **Responsive Strategy**: Implemented "Mobile-First" design using Tailwind's breakpoint system, with specific treatments for Tablet and Desktop headers.
+- **Validation Strategy**: Client-side validation prevents invalid submissions, including protection against negative quantities or prices in the item list.
 
 ## 📦 Setup & Installation
 1. Clone the repository:
