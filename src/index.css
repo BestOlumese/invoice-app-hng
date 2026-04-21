@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary-100: #7C5DFA;
+  --color-primary-200: #9277FF;
+  --color-primary-300: #1E2139;
+  --color-primary-400: #252945;
+
+  --color-secondary-100: #DFE3FA;
+  --color-secondary-200: #888EB0;
+  --color-secondary-300: #7E88C3;
+  --color-secondary-400: #0C0E16;
+
+  --color-accent-100: #EC5757;
+  --color-accent-200: #FF9797;
+  --color-accent-300: #F8F8FB;
+  --color-accent-400: #141625;
+
+  --color-status-paid: #33D69F;
+  --color-status-paid-text: #177253;
+  --color-status-pending: #FF8F00;
+  --color-status-pending-text: #965400;
+  --color-status-draft: #373B53;
+  --color-status-draft-text: #373B53;
+}
+
+@layer base {
+  html {
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: "League Spartan", sans-serif;
+  }
+ 
+  body {
+    @apply bg-accent-300 text-slate-900;
+    transition: background-color 0.3s ease;
+  }
+  .dark body {
+    @apply bg-accent-400 text-slate-50;
+  }
+}
